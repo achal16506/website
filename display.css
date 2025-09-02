@@ -1,0 +1,117 @@
+
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: color #fff8dc;
+}
+
+.header-content {
+    text-align: left;
+    margin-right: 25px;
+}
+
+.nitte {
+    width: 550px; 
+    height: auto;
+
+}
+
+
+.navbar {
+    background-color: #274b6d;
+}
+
+.nav-content {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;             
+    justify-content: center;
+    align-items: center;
+    background-color: #274b6d;
+}
+
+.nav-content li {
+    margin: 0 10px;
+    position: relative;
+}
+
+.nav-content1, .dropbtn {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px 15px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #3b6288;
+    min-width: 200px;
+    z-index: 1;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px 15px;
+    color: white;
+    text-decoration: none;
+}
+
+.dropdown-content a:hover {
+    background-color: #517a9c ;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.picture {
+    margin-top: 10px;
+    margin-right: 25px;
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+}
+
+.college-picture p {
+    font-size: 18px;
+    line-height: 1.8;
+    padding: 0 40px;
+    text-align: justify;
+    color: #222; /* Slightly darker text for readability */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 40px;
+}
+
+
+.site-footer {
+    background-color: #1e3d59; /* Clean dark blue */
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.site-footer .social-links {
+    margin-bottom: 10px;
+}
+
+.site-footer .social-links a {
+    color: #f1f1f1;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.site-footer .social-links a:hover {
+    color: #ffcc00; /* Soft gold on hover */
+}
